@@ -14,7 +14,7 @@
       min-height: 100vh;
       min-height: 100dvh;
       display: flex;
-      flex-direction: column;
+      align-items: center;
       justify-content: center;
       background: #fff;
       color: #1f1f1f;
@@ -26,19 +26,19 @@
 
     main {
       width: 100%;
-      max-width: 36rem;
-      margin: 0 auto;
+      max-width: 34rem;
+      text-align: center;
       padding:
-        max(1.5rem, env(safe-area-inset-top))
+        max(1rem, env(safe-area-inset-top))
         max(1.25rem, env(safe-area-inset-right))
-        max(1.5rem, env(safe-area-inset-bottom))
+        max(1rem, env(safe-area-inset-bottom))
         max(1.25rem, env(safe-area-inset-left));
     }
 
     .kicker {
       display: inline-block;
-      margin: 0 0 0.9rem;
-      padding: 0.25rem 0.75rem;
+      margin: 0 0 0.6rem;
+      padding: 0.2rem 0.7rem;
       background: #f0f1f3;
       color: #555;
       font-size: 0.85rem;
@@ -46,8 +46,8 @@
     }
 
     h1 {
-      margin: 0 0 0.75rem;
-      font-size: clamp(1.45rem, 6vw, 2rem);
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.4rem, 6vw, 1.9rem);
       font-weight: 700;
       line-height: 1.2;
       letter-spacing: -0.015em;
@@ -55,17 +55,17 @@
     }
 
     .lead {
-      margin: 0 0 1.25rem;
+      margin: 0 0 0.9rem;
       color: #555;
+      text-wrap: balance;
     }
 
     .button {
       display: block;
-      padding: 0.9rem 1.5rem;
+      padding: 0.85rem 1.5rem;
       background: #333;
       color: #fff;
       font-weight: 600;
-      text-align: center;
       text-decoration: none;
       border-radius: 12px;
     }
@@ -80,8 +80,9 @@
     img {
       display: block;
       width: 100%;
+      max-width: 28rem;
       height: auto;
-      margin-top: 1.5rem;
+      margin: 0.5rem auto 0;
     }
 
     @media (min-width: 600px) {

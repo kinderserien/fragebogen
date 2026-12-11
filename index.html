@@ -15,6 +15,7 @@
       min-height: 100dvh;
       display: flex;
       flex-direction: column;
+      justify-content: center;
       background: #fff;
       color: #1f1f1f;
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -23,14 +24,14 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .content {
+    main {
       width: 100%;
       max-width: 36rem;
       margin: 0 auto;
       padding:
         max(1.5rem, env(safe-area-inset-top))
         max(1.25rem, env(safe-area-inset-right))
-        0
+        max(1.5rem, env(safe-area-inset-bottom))
         max(1.25rem, env(safe-area-inset-left));
     }
 
@@ -76,41 +77,25 @@
       outline-offset: 3px;
     }
 
-    .art {
-      margin-top: auto;
-      width: 100%;
-      max-width: 36rem;
-      margin-left: auto;
-      margin-right: auto;
-      padding:
-        1.5rem
-        max(0.5rem, env(safe-area-inset-right))
-        max(0.5rem, env(safe-area-inset-bottom))
-        max(0.5rem, env(safe-area-inset-left));
-    }
-
-    .art img {
+    img {
       display: block;
       width: 100%;
       height: auto;
+      margin-top: 1.5rem;
     }
 
     @media (min-width: 600px) {
-      .content { padding-top: 3rem; }
       .button { display: inline-block; }
     }
   </style>
 </head>
 <body>
-  <div class="content">
+  <main>
     <p class="kicker">Fragebogen der Seminarfacharbeit</p>
     <h1>Was macht eine moderne animierte Kinderserie für Kinder im Alter von 3 bis 6 Jahren kindgerecht?</h1>
     <p class="lead">Bewerten Sie eine Serie mit dem SerienKompass und erhalten Sie einen Score, der angibt, wie geeignet sie für Kinder ist.</p>
     <a class="button" href="https://serienkompass.vercel.app">Zum SerienKompass</a>
-  </div>
-
-  <div class="art">
     <img src="05_MonsterAlle.PNG" alt="Vier kleine Monster in Blau, Grün, Orange und Rot. Das blaue hält einen Kompass.">
-  </div>
+  </main>
 </body>
 </html>

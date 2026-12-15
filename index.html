@@ -7,15 +7,18 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; }
 
-    html { -webkit-text-size-adjust: 100%; }
+    html {
+      -webkit-text-size-adjust: 100%;
+      height: 100%;
+    }
 
     body {
       margin: 0;
       min-height: 100vh;
       min-height: 100dvh;
       display: flex;
-      align-items: center;
-      justify-content: center;
+      align-items: center;      /* vertikal zentriert */
+      justify-content: center;  /* horizontal zentriert */
       background: #fff;
       color: #1f1f1f;
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -41,7 +44,7 @@
 
     .kicker {
       display: inline-block;
-      margin: 0 0 0.6rem;
+      margin: 0 0 0.75rem;
       padding: 0.2rem 0.7rem;
       background: #f0f1f3;
       color: #555;
@@ -50,12 +53,20 @@
     }
 
     h1 {
-      margin: 0 0 1.75rem; /* mehr Abstand: Text -> Knopf */
+      margin: 0 0 1rem;
       font-size: clamp(1.4rem, 6vw, 1.9rem);
       font-weight: 700;
       line-height: 1.2;
       letter-spacing: -0.015em;
       text-wrap: balance;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 28rem;
+      height: auto;
+      margin: 0 auto 1.5rem;
     }
 
     .button {
@@ -90,14 +101,6 @@
       stroke-linejoin: round;
     }
 
-    img {
-      display: block;
-      width: 100%;
-      max-width: 28rem;
-      height: auto;
-      margin: 0.25rem auto 0; /* weniger Abstand: Knopf -> Bild */
-    }
-
     @media (min-width: 600px) {
       .button { width: auto; }
     }
@@ -107,13 +110,13 @@
   <main>
     <p class="kicker">Fragebogen der Seminarfacharbeit</p>
     <h1>Was macht eine moderne animierte Kinderserie für Kinder im Alter von 3 bis 6 Jahren kindgerecht?</h1>
+    <img src="05_MonsterAlle.PNG" alt="Vier kleine Monster in Blau, Grün, Orange und Rot. Das blaue hält einen Kompass.">
     <a class="button" href="https://serienkompass.vercel.app">
       <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
         <path d="M3 12h16M13 6l6 6-6 6"/>
       </svg>
       Zum SerienKompass
     </a>
-    <img src="05_MonsterAlle.PNG" alt="Vier kleine Monster in Blau, Grün, Orange und Rot. Das blaue hält einen Kompass.">
   </main>
 </body>
 </html>
